@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flota · Sibarys Transporte Corporativo</title>
+<meta name="description" content="Sedanes, SUVs, vans, minibuses, buses y camiones cisterna. Flota renovada en un 70% en 2025.">
+<meta name="theme-color" content="#0E0D0C">
+<meta property="og:title" content="Flota · Sibarys Transporte Corporativo">
+<meta property="og:description" content="Sedanes, SUVs, vans, minibuses, buses y camiones cisterna. Flota renovada en un 70% en 2025.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PY">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" href="fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="nav-wrap contenedor">
+  <header class="nav">
+    <a class="nav-logo" href="index.html"><img src="img/logo.png" alt="Sibarys Transporte Corporativo" width="48" height="42"></a>
+    <button class="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="flota.html" class="activo" aria-current="page">Flota</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="contacto.html">Contacto</a>
+      <a class="boton boton-oro" href="contacto.html">Cotizar <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    </nav>
+  </header>
+</div>
+
+<main>
+<section class="contenedor titulo-pagina">
+  <h1>Flo<span class="oro">ta</span></h1>
+  <p>Del sedán al bus, con la unidad justa para cada traslado. Flota renovada en un 70&nbsp;% en 2025.</p>
+</section>
+
+<div class="zona-clara" style="margin-top:0">
+  <section class="contenedor seccion" id="flota">
+    <div class="cabecera">
+      <h2 class="titulo-seccion">Recorré la flota</h2>
+      <div class="pestanas" role="tablist" aria-label="Tipos de vehículo"><button class="pestana" type="button" role="tab" aria-selected="true" aria-controls="flota-escena">Sedanes</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">SUVs</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Vans ejecutivas</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Minibús 15</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Minibús 19</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Buses</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Camiones cisterna</button></div>
+    </div>
+    <div class="carrusel-flota" data-carrusel aria-roledescription="carrusel" aria-label="Tipos de vehículo">
+      <div class="escena-flota" id="flota-escena" aria-live="polite">
+        <figure class="slide-flota activo" aria-hidden="false">
+          <img src="img/flota/sedan.svg" alt="Ilustración de sedanes" width="800" height="300" loading="lazy">
+          <figcaption><strong>Sedanes</strong> <span>Hyundai HB20S · Suzuki Baleno</span><em>Traslados ejecutivos: directivos, embajadas y huéspedes de hotel.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/suv.svg" alt="Ilustración de suvs" width="800" height="300" loading="lazy">
+          <figcaption><strong>SUVs</strong> <span>Hyundai Creta · Nissan Kicks</span><em>Más espacio y comodidad para ejecutivos y trayectos largos.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/van.svg" alt="Ilustración de vans ejecutivas" width="800" height="300" loading="lazy">
+          <figcaption><strong>Vans ejecutivas</strong> <span>Hyundai Staria · Staria híbrida · Hyundai H1</span><em>Para grupos chicos, tripulaciones y comitivas.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>10</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/minibus.svg" alt="Ilustración de minibús" width="800" height="300" loading="lazy">
+          <figcaption><strong>Minibuses</strong> <span>Renault Master · Hyundai H350 · Mercedes-Benz Sprinter 414</span><em>Transporte de personal por turnos, grupos y eventos.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>15</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/minibus-19.svg" alt="Ilustración de minibús grande" width="800" height="300" loading="lazy">
+          <figcaption><strong>Minibuses</strong> <span>Mercedes-Benz Sprinter 515</span><em>Para grupos más grandes y traslados con equipaje.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>19</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/microbus.svg" alt="Ilustración de bus" width="800" height="300" loading="lazy">
+          <figcaption><strong>Buses</strong> <span>Volare · buses de 44 asientos</span><em>Para grupos grandes, traslados de personal y eventos.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>44</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/cisterna.svg" alt="Ilustración de camiones cisterna" width="800" height="300" loading="lazy">
+          <figcaption><strong>Camiones cisterna</strong> <span>Scania</span><em>Flete de combustible y alcohol en cisternas propias.</em></figcaption>
+        </figure>
+      </div>
+      <button class="flecha-carrusel izq" type="button" aria-label="Vehículo anterior"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="flecha-carrusel der" type="button" aria-label="Vehículo siguiente"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <div class="puntos-carrusel"><button class="punto-carrusel" type="button" aria-label="Ver Sedanes" aria-current="true"></button><button class="punto-carrusel" type="button" aria-label="Ver SUVs"></button><button class="punto-carrusel" type="button" aria-label="Ver Vans ejecutivas"></button><button class="punto-carrusel" type="button" aria-label="Ver minibuses de hasta 15 pasajeros"></button><button class="punto-carrusel" type="button" aria-label="Ver minibuses de hasta 19 pasajeros"></button><button class="punto-carrusel" type="button" aria-label="Ver buses"></button><button class="punto-carrusel" type="button" aria-label="Ver Camiones cisterna"></button></div>
+    </div>
+    <p class="nota-flota">Ilustraciones de referencia. Capacidad máxima de pasajeros por vehículo. <a href="contacto.html">Cotizar un traslado</a></p>
+  </section>
+
+  <section class="contenedor seccion">
+    <h2 class="titulo-seccion" style="margin-bottom:32px">De un vistazo</h2>
+    <ul class="grilla-capacidad">
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/sedan.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>Sedanes</h3>
+        <p>Hyundai HB20S · Suzuki Baleno</p>
+        <span class="cupo">Hasta <b>4</b> pasajeros</span>
+      </li>
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/suv.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>SUVs</h3>
+        <p>Hyundai Creta · Nissan Kicks</p>
+        <span class="cupo">Hasta <b>4</b> pasajeros</span>
+      </li>
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/van.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>Vans ejecutivas</h3>
+        <p>Hyundai Staria · Staria híbrida · Hyundai H1</p>
+        <span class="cupo">Hasta <b>10</b> pasajeros</span>
+      </li>
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/minibus.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>Minibuses</h3>
+        <p>Renault Master · Hyundai H350 · Mercedes-Benz Sprinter 414</p>
+        <span class="cupo">Hasta <b>15</b> pasajeros</span>
+      </li>
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/minibus-19.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>Minibuses</h3>
+        <p>Mercedes-Benz Sprinter 515</p>
+        <span class="cupo">Hasta <b>19</b> pasajeros</span>
+      </li>
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/microbus.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>Buses</h3>
+        <p>Volare · buses de 44 asientos</p>
+        <span class="cupo">Hasta <b>44</b> pasajeros</span>
+      </li>
+      <li class="tarjeta-capacidad">
+        <img src="img/flota/cisterna.svg" alt="" width="800" height="300" loading="lazy">
+        <h3>Camiones cisterna</h3>
+        <p>Scania</p>
+        <span class="cupo">Flete en cisterna</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="contenedor seccion" style="padding-bottom:100px">
+    <h2 class="titulo-seccion" style="margin-bottom:32px">Nuestras unidades</h2>
+    <div class="galeria"><figure class="foto-galeria"><img src="img/linea-ejecutiva.jpg" alt="Línea ejecutiva: sedán, SUV y van" loading="lazy" style=""><figcaption>Línea ejecutiva: sedán, SUV y van</figcaption></figure><figure class="foto-galeria"><img src="img/minibuses.jpg" alt="Minibuses en nuestro tinglado" loading="lazy" style="object-position:center 65%"><figcaption>Minibuses en nuestro tinglado</figcaption></figure><figure class="foto-galeria"><img src="img/vans.jpg" alt="Vans Hyundai Staria" loading="lazy" style=""><figcaption>Vans Hyundai Staria</figcaption></figure><figure class="foto-galeria"><img src="img/sedan-chofer.jpg" alt="Chofer de la línea ejecutiva" loading="lazy" style=""><figcaption>Chofer de la línea ejecutiva</figcaption></figure><figure class="foto-galeria"><img src="img/cisterna-scania.jpg" alt="Camión cisterna" loading="lazy" style=""><figcaption>Camión cisterna</figcaption></figure></div>
+  </section>
+</div>
+</main>
+<section class="contacto">
+  <div class="cta-caja">
+    <div>
+      <h2>¿Qué vehículo necesita?</h2>
+      <p>Cuéntenos cuántos pasajeros viajan y le recomendamos la unidad justa.</p>
+    </div>
+    <div class="acciones">
+      <a class="boton boton-negro" href="contacto.html">Pedir cotización</a>
+      <a class="boton boton-borde-negro" href="contacto.html" data-whatsapp="contacto.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</section>
+<footer class="pie">
+  <div class="contenedor pie-grid">
+    <div class="pie-marca">
+      <img src="img/logo.png" alt="Sibarys Transporte Corporativo" width="64" height="56">
+      <p>Transporte corporativo y ejecutivo desde Luque, Paraguay.</p>
+      <p class="pie-horario"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Atención 24 horas, los 7 días</p>
+    </div>
+    <div><h3>Páginas</h3><ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="flota.html">Flota</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="clientes.html">Clientes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+    <div><h3>Contacto</h3><ul>
+      <li>[WHATSAPP INSTITUCIONAL]</li>
+      <li>[CORREO DE CONTACTO]</li>
+      <li>[DIRECCIÓN] · Luque, Paraguay</li>
+    </ul></div>
+    
+  </div>
+  <div class="contenedor pie-base">
+    <span>© 2026 Sibarys S.A.</span>
+    <span>Powered by Riccardo Clemotte</span>
+  </div>
+</footer>
+<a class="wa-flotante" href="contacto.html" data-whatsapp="contacto.html" aria-label="Escribir por WhatsApp"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+</body>
+</html>

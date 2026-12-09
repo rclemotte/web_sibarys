@@ -1,14 +1,13 @@
 # Web de Sibarys
 
-Sitio estático (HTML + CSS + JS, sin build) de Sibarys Transporte Corporativo.
+Sitio estático (HTML + CSS + JS, sin build en Vercel).
 
-- `index.html` — Inicio
-- `servicios.html` — Servicios
-- `styles.css` — estilos (dorado, negro, gris y blanco)
-- `app.js` — menú en celular, pestañas de flota y servicios, formulario → WhatsApp
-- `img/` — fotos y logo
+Páginas: `index.html`, `servicios.html`, `flota.html`, `nosotros.html`, `clientes.html`, `contacto.html`.
 
-Para activar WhatsApp: completar la constante `WHATSAPP` al inicio de `app.js`
-(formato internacional sin `+`, ej. `595981123456`).
+Las páginas se generan con `python3 tools/generar.py` a partir de `tools/partes/`.
+Para cambiar algo, editar el generador o las partes y volver a generar (no editar los .html a mano).
 
-Deploy: Vercel, sin configuración (Framework: Other).
+- Datos de contacto y redes: `CONTACTO` y `REDES` en `tools/generar.py`.
+- WhatsApp de los botones y el formulario: constante `WHATSAPP` en `app.js`
+  (formato internacional sin `+`, ej. `595981123456`).
+- Ilustraciones de la flota: `img/flota/*.svg`.
