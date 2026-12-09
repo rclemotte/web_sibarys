@@ -300,3 +300,14 @@ main { overflow-x: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { .slide-flota { transition: none; } }
 @media (max-width: 600px) { #flota .pestanas { display: none; } }
+
+.capacidad { margin-top: 8px; display: inline-flex; align-items: flex-start; gap: 8px; align-self: center; max-width: 560px; padding: 9px 16px; border-radius: 999px; background: rgba(212,168,67,.12); border: 1px solid rgba(212,168,67,.35); color: var(--blanco); font-size: 14px; line-height: 1.45; text-align: left; }
+.capacidad svg { flex: none; margin-top: 2px; color: var(--oro); }
+.capacidad i { font-style: normal; }
+.capacidad b { color: var(--oro); }
+@media (max-width: 600px) { .capacidad { border-radius: 18px; font-size: 13px; } }
+.escena-flota { grid-template-columns: minmax(0, 1fr); }
+.slide-flota { min-width: 0; }
+.slide-flota figcaption { max-width: 100%; padding: 0 4px; }
+@media (max-width: 600px) { .flecha-carrusel { top: 18%; } }
+.carrusel-flota { overflow: clip; }
