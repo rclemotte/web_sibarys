@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Ilustración: cisterna">
 <defs>
 <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
- <stop offset="0" stop-color="#f2f3f5"/><stop offset=".3" stop-color="#c9cdd2"/><stop offset=".7" stop-color="#8d9399"/><stop offset="1" stop-color="#555a60"/>
+ <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f1f2f4"/><stop offset=".8" stop-color="#d3d6da"/><stop offset="1" stop-color="#a9adb2"/>
 </linearGradient>
 <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
  <stop offset="0" stop-color="#4b5563"/><stop offset=".55" stop-color="#1c232c"/><stop offset="1" stop-color="#0c1015"/>
@@ -28,8 +28,8 @@
 <rect x="170" y="42" width="66" height="72" rx="5" fill="url(#vidrio)"/>
 <path d="M100,112 L126,44 L136,44 L110,114 Z" fill="#fff" opacity=".08"/>
 <path stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none" d="M118,32 L238,32"/>
-<path stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6" fill="none" d="M164,40 L164,212 M88,160 L248,160 M240,130 L240,200"/>
-<path d="M82,170 L118,168 L118,182 L82,184 Z" fill="#f4efe0"/>
+<path stroke="#9aa0a6" stroke-opacity=".8" stroke-width="1.6" fill="none" d="M164,40 L164,212 M88,160 L248,160 M240,130 L240,200"/>
+<path d="M82,170 L118,168 L118,182 L82,184 Z" fill="#c9d3de" stroke="#8a929a" stroke-width="1"/>
 <rect x="88" y="190" width="52" height="8" rx="2" fill="#0c0d0e" opacity=".6"/>
 <circle cx="176" cy="238" r="40" fill="#0b0b0c"/>
 <circle cx="176" cy="238" r="37" fill="none" stroke="#1f2023" stroke-width="3"/>

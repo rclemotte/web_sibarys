@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Ilustración: minibus-19">
 <defs>
 <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
- <stop offset="0" stop-color="#f2f3f5"/><stop offset=".3" stop-color="#c9cdd2"/><stop offset=".7" stop-color="#8d9399"/><stop offset="1" stop-color="#555a60"/>
+ <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f1f2f4"/><stop offset=".8" stop-color="#d3d6da"/><stop offset="1" stop-color="#a9adb2"/>
 </linearGradient>
 <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
  <stop offset="0" stop-color="#4b5563"/><stop offset=".55" stop-color="#1c232c"/><stop offset="1" stop-color="#0c1015"/>
@@ -23,9 +23,9 @@
 <rect x="238" y="66" width="78" height="62" rx="6" fill="url(#vidrio)"/><rect x="324" y="66" width="78" height="62" rx="6" fill="url(#vidrio)"/><rect x="410" y="66" width="78" height="62" rx="6" fill="url(#vidrio)"/><rect x="496" y="66" width="78" height="62" rx="6" fill="url(#vidrio)"/><rect x="582" y="66" width="78" height="62" rx="6" fill="url(#vidrio)"/><rect x="668" y="66" width="78" height="62" rx="6" fill="url(#vidrio)"/>
 <path d="M166,128 L192,64 L200,64 L176,130 Z" fill="#fff" opacity=".08"/>
 <path stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none" d="M210,42 L742,42 M228,140 L752,140"/>
-<path stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6" fill="none" d="M228,52 L228,224 M232,140 L232,200 M318,140 L318,222 M96,188 L752,188"/>
+<path stroke="#9aa0a6" stroke-opacity=".8" stroke-width="1.6" fill="none" d="M228,52 L228,224 M232,140 L232,200 M318,140 L318,222 M96,188 L752,188"/>
 <rect x="288" y="160" width="22" height="5" rx="2.5" fill="#5b6066"/>
-<path d="M92,170 L134,162 L132,176 L94,182 Z" fill="#f4efe0"/>
+<path d="M92,170 L134,162 L132,176 L94,182 Z" fill="#c9d3de" stroke="#8a929a" stroke-width="1"/>
 <path d="M758,60 L746,60 L746,110 L758,110 Z" fill="#7a5a3a"/>
 <circle cx="206" cy="238" r="40" fill="#0b0b0c"/>
 <circle cx="206" cy="238" r="37" fill="none" stroke="#1f2023" stroke-width="3"/>

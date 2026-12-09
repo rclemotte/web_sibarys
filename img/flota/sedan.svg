@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Ilustración: sedan">
 <defs>
 <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
- <stop offset="0" stop-color="#f2f3f5"/><stop offset=".3" stop-color="#c9cdd2"/><stop offset=".7" stop-color="#8d9399"/><stop offset="1" stop-color="#555a60"/>
+ <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f1f2f4"/><stop offset=".8" stop-color="#d3d6da"/><stop offset="1" stop-color="#a9adb2"/>
 </linearGradient>
 <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
  <stop offset="0" stop-color="#4b5563"/><stop offset=".55" stop-color="#1c232c"/><stop offset="1" stop-color="#0c1015"/>
@@ -23,9 +23,9 @@
 <rect x="447" y="110" width="9" height="46" fill="#1d2127"/>
 <path d="M300,124 L330,118 L314,146 Z" fill="#fff" opacity=".07"/>
 <path stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none" d="M150,164 L270,154 M612,158 L700,166 M290,155 L612,158"/>
-<path stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6" fill="none" d="M300,158 L300,222 M452,158 L452,224 M600,160 L600,214 M110,200 L700,200"/>
+<path stroke="#9aa0a6" stroke-opacity=".8" stroke-width="1.6" fill="none" d="M300,158 L300,222 M452,158 L452,224 M600,160 L600,214 M110,200 L700,200"/>
 <rect x="400" y="172" width="22" height="5" rx="2.5" fill="#5b6066"/><rect x="545" y="172" width="22" height="5" rx="2.5" fill="#5b6066"/>
-<path d="M102,180 L150,173 L147,184 L104,190 Z" fill="#f4efe0"/>
+<path d="M102,180 L150,173 L147,184 L104,190 Z" fill="#c9d3de" stroke="#8a929a" stroke-width="1"/>
 <path d="M716,172 L692,168 L694,180 L716,184 Z" fill="#7a5a3a"/>
 <circle cx="205" cy="236" r="40" fill="#0b0b0c"/>
 <circle cx="205" cy="236" r="37" fill="none" stroke="#1f2023" stroke-width="3"/>

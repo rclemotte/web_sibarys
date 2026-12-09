@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Ilustración: minibus">
 <defs>
 <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
- <stop offset="0" stop-color="#f2f3f5"/><stop offset=".3" stop-color="#c9cdd2"/><stop offset=".7" stop-color="#8d9399"/><stop offset="1" stop-color="#555a60"/>
+ <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f1f2f4"/><stop offset=".8" stop-color="#d3d6da"/><stop offset="1" stop-color="#a9adb2"/>
 </linearGradient>
 <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
  <stop offset="0" stop-color="#4b5563"/><stop offset=".55" stop-color="#1c232c"/><stop offset="1" stop-color="#0c1015"/>
@@ -23,9 +23,9 @@
 <rect x="250" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="342" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="434" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="526" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="618" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/>
 <path d="M178,128 L204,64 L212,64 L188,130 Z" fill="#fff" opacity=".08"/>
 <path stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none" d="M222,42 L712,42 M240,140 L722,140"/>
-<path stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6" fill="none" d="M240,52 L240,224 M244,140 L244,200 M330,140 L330,222 M108,188 L722,188"/>
+<path stroke="#9aa0a6" stroke-opacity=".8" stroke-width="1.6" fill="none" d="M240,52 L240,224 M244,140 L244,200 M330,140 L330,222 M108,188 L722,188"/>
 <rect x="300" y="160" width="22" height="5" rx="2.5" fill="#5b6066"/>
-<path d="M104,170 L146,162 L144,176 L106,182 Z" fill="#f4efe0"/>
+<path d="M104,170 L146,162 L144,176 L106,182 Z" fill="#c9d3de" stroke="#8a929a" stroke-width="1"/>
 <path d="M728,60 L716,60 L716,110 L728,110 Z" fill="#7a5a3a"/>
 <circle cx="218" cy="238" r="40" fill="#0b0b0c"/>
 <circle cx="218" cy="238" r="37" fill="none" stroke="#1f2023" stroke-width="3"/>

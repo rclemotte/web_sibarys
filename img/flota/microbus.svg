@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Ilustración: microbus">
 <defs>
 <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
- <stop offset="0" stop-color="#f2f3f5"/><stop offset=".3" stop-color="#c9cdd2"/><stop offset=".7" stop-color="#8d9399"/><stop offset="1" stop-color="#555a60"/>
+ <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f1f2f4"/><stop offset=".8" stop-color="#d3d6da"/><stop offset="1" stop-color="#a9adb2"/>
 </linearGradient>
 <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
  <stop offset="0" stop-color="#4b5563"/><stop offset=".55" stop-color="#1c232c"/><stop offset="1" stop-color="#0c1015"/>
@@ -22,12 +22,12 @@
 <path fill="url(#vidrio)" d="M94,62 Q96,48 112,48 L158,48 L158,150 L94,150 Z"/>
 <rect x="170" y="48" width="84" height="110" rx="4" fill="url(#vidrio)"/>
 <line x1="212" y1="48" x2="212" y2="158" stroke="#1d2127" stroke-width="4"/>
-<path d="M170,48 L170,186 M254,48 L254,186" stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6"/>
+<path d="M170,48 L170,186 M254,48 L254,186" stroke="#9aa0a6" stroke-opacity=".8" stroke-width="1.6"/>
 <rect x="268" y="58" width="88" height="70" rx="6" fill="url(#vidrio)"/><rect x="364" y="58" width="88" height="70" rx="6" fill="url(#vidrio)"/><rect x="460" y="58" width="88" height="70" rx="6" fill="url(#vidrio)"/><rect x="556" y="58" width="88" height="70" rx="6" fill="url(#vidrio)"/><rect x="652" y="58" width="88" height="70" rx="6" fill="url(#vidrio)"/>
 <path d="M104,140 L132,54 L142,54 L114,140 Z" fill="#fff" opacity=".08"/>
 <path stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none" d="M118,40 L724,40 M262,140 L736,140"/>
-<path stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6" fill="none" d="M262,52 L262,226 M268,190 L736,190"/>
-<path d="M90,172 L150,170 L150,184 L90,186 Z" fill="#f4efe0"/>
+<path stroke="#9aa0a6" stroke-opacity=".8" stroke-width="1.6" fill="none" d="M262,52 L262,226 M268,190 L736,190"/>
+<path d="M90,172 L150,170 L150,184 L90,186 Z" fill="#c9d3de" stroke="#8a929a" stroke-width="1"/>
 <path d="M740,64 L730,64 L730,120 L740,120 Z" fill="#7a5a3a"/>
 <circle cx="212" cy="240" r="42" fill="#0b0b0c"/>
 <circle cx="212" cy="240" r="39" fill="none" stroke="#1f2023" stroke-width="3"/>
