@@ -267,7 +267,7 @@ def pagina_servicios():
 
 
 CAPACIDADES = [
-    ("hatch", "Hatch", "Hyundai HB20 · Suzuki Baleno", 4),
+    ("hatch", "Hatchback", "Hyundai HB20", 4),
     ("sedan", "Sedán", "Hyundai HB20S", 4),
     ("suv", "SUV", "Hyundai Creta · Nissan Kicks", 4),
     ("van", "Van", "Hyundai Staria · Staria híbrida · Hyundai H1", 10),
@@ -304,11 +304,11 @@ def pagina_flota():
     return (
         head(
             "Flota · Sibarys Transporte Corporativo",
-            "Hatch, sedán, SUV, van, minibús, bus y camiones cisterna. Flota renovada en un 70% en 2025.",
+            "Hatchback, sedán, SUV, van, minibús, bus y camiones cisterna. Flota renovada en un 70% en 2025.",
         )
         + nav("flota.html")
         + "\n<main>\n"
-        + titulo_pagina("Flo", "ta", "Del hatch al bus, con la unidad justa para cada traslado. Flota renovada en un 70&nbsp;% en 2025.")
+        + titulo_pagina("Flo", "ta", "Del hatchback al bus, con la unidad justa para cada traslado. Flota renovada en un 70&nbsp;% en 2025.")
         + f'''
 <div class="zona-clara" style="margin-top:0">
 {flota}
