@@ -104,20 +104,43 @@
 </section>
 
 <div class="zona-clara">
-  <section class="contenedor seccion" id="flota" data-visor>
-    <script type="application/json">[{"nombre": "Sedanes y SUVs", "etiqueta": "Línea ejecutiva", "texto": "Kia K4, SUVs y vans Hyundai Staria para traslados ejecutivos, embajadas y huéspedes de hotel.", "foto": "img/sedan-chofer.jpg", "alt": "Chofer de Sibarys junto a un Kia K4"}, {"nombre": "Vans ejecutivas", "etiqueta": "Hyundai Staria", "texto": "Para grupos chicos, tripulaciones y comitivas, con todo el confort de la línea ejecutiva.", "foto": "img/vans.jpg", "alt": "Tres vans Hyundai Staria de Sibarys"}, {"nombre": "Minibuses", "etiqueta": "Sprinter y Master", "texto": "Mercedes-Benz Sprinter y Renault Master para transporte de personal, grupos y eventos de gran envergadura.", "foto": "img/minibuses.jpg", "alt": "Minibuses Mercedes-Benz Sprinter en el tinglado de Sibarys", "pos": "center 65%"}, {"nombre": "Camiones cisterna", "etiqueta": "Scania e Iveco", "texto": "Flete de combustible y alcohol en cisternas propias para emblemas de combustible.", "foto": "img/cisterna-scania.jpg", "alt": "Camión Scania con cisterna"}]</script>
+  <section class="contenedor seccion" id="flota">
     <div class="cabecera">
       <h2 class="titulo-seccion">Nuestra flota<span style="color:#B08A35">.</span></h2>
-      <div class="pestanas" role="tablist" aria-label="Tipos de vehículo"><button class="pestana" type="button" role="tab" aria-selected="true">Sedanes y SUVs</button><button class="pestana" type="button" role="tab" aria-selected="false">Vans ejecutivas</button><button class="pestana" type="button" role="tab" aria-selected="false">Minibuses</button><button class="pestana" type="button" role="tab" aria-selected="false">Camiones cisterna</button></div>
+      <div class="pestanas" role="tablist" aria-label="Tipos de vehículo"><button class="pestana" type="button" role="tab" aria-selected="true" aria-controls="flota-escena">Sedanes</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">SUVs</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Vans ejecutivas</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Minibuses</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Microbús</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Camiones cisterna</button></div>
     </div>
-    <div class="visor">
-      <div class="visor-foto"><img data-campo="foto" src="img/sedan-chofer.jpg" alt="Chofer de Sibarys junto a un Kia K4" loading="lazy"></div>
-      <div class="visor-info">
-        <span class="etiqueta" data-campo="etiqueta">Línea ejecutiva</span>
-        <div><h3 data-campo="nombre">Sedanes y SUVs</h3><p data-campo="texto">Kia K4, SUVs y vans Hyundai Staria para traslados ejecutivos, embajadas y huéspedes de hotel.</p></div>
-        <a class="boton boton-blanco" href="#contacto">Cotizar este servicio</a>
+    <div class="carrusel-flota" data-carrusel aria-roledescription="carrusel" aria-label="Tipos de vehículo">
+      <div class="escena-flota" id="flota-escena" aria-live="polite">
+        <figure class="slide-flota activo" aria-hidden="false">
+          <img src="img/flota/sedan.svg" alt="Ilustración de sedanes" width="800" height="300" loading="lazy">
+          <figcaption><strong>Sedanes</strong> <span>Hyundai HB20S · Suzuki Baleno</span><em>Traslados ejecutivos para una a cuatro personas: directivos, embajadas y huéspedes de hotel.</em></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/suv.svg" alt="Ilustración de suvs" width="800" height="300" loading="lazy">
+          <figcaption><strong>SUVs</strong> <span>Hyundai Creta · Nissan Kicks</span><em>Más espacio y comodidad para ejecutivos y trayectos largos.</em></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/van.svg" alt="Ilustración de vans ejecutivas" width="800" height="300" loading="lazy">
+          <figcaption><strong>Vans ejecutivas</strong> <span>Hyundai Staria · Staria híbrida · Hyundai H1</span><em>Para grupos chicos, tripulaciones y comitivas, con el confort de la línea ejecutiva.</em></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/minibus.svg" alt="Ilustración de minibuses" width="800" height="300" loading="lazy">
+          <figcaption><strong>Minibuses</strong> <span>Mercedes-Benz Sprinter · Renault Master · Hyundai H350</span><em>Transporte de personal por turnos, grupos y eventos.</em></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/microbus.svg" alt="Ilustración de microbús" width="800" height="300" loading="lazy">
+          <figcaption><strong>Microbús</strong> <span>Volare</span><em>Para grupos grandes, traslados de personal y eventos de mayor envergadura.</em></figcaption>
+        </figure>
+        <figure class="slide-flota" aria-hidden="true">
+          <img src="img/flota/cisterna.svg" alt="Ilustración de camiones cisterna" width="800" height="300" loading="lazy">
+          <figcaption><strong>Camiones cisterna</strong> <span>Scania</span><em>Flete de combustible y alcohol en cisternas propias.</em></figcaption>
+        </figure>
       </div>
+      <button class="flecha-carrusel izq" type="button" aria-label="Vehículo anterior"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="flecha-carrusel der" type="button" aria-label="Vehículo siguiente"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <div class="puntos-carrusel"><button class="punto-carrusel" type="button" aria-label="Ver Sedanes" aria-current="true"></button><button class="punto-carrusel" type="button" aria-label="Ver SUVs"></button><button class="punto-carrusel" type="button" aria-label="Ver Vans ejecutivas"></button><button class="punto-carrusel" type="button" aria-label="Ver Minibuses"></button><button class="punto-carrusel" type="button" aria-label="Ver Microbús"></button><button class="punto-carrusel" type="button" aria-label="Ver Camiones cisterna"></button></div>
     </div>
+    <p class="nota-flota">Ilustraciones de referencia. Flota renovada en un 70&nbsp;% en 2025. <a href="#contacto">Cotizar un traslado</a></p>
   </section>
 
   <section class="contenedor coordinacion" style="padding-top:110px">

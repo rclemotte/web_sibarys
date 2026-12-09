@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Ilustración: minibus">
+<defs>
+<linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#f2f3f5"/><stop offset=".3" stop-color="#c9cdd2"/><stop offset=".7" stop-color="#8d9399"/><stop offset="1" stop-color="#555a60"/>
+</linearGradient>
+<linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#4b5563"/><stop offset=".55" stop-color="#1c232c"/><stop offset="1" stop-color="#0c1015"/>
+</linearGradient>
+<linearGradient id="tanque" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#eef0f2"/><stop offset=".35" stop-color="#c3c8ce"/><stop offset=".75" stop-color="#8a9097"/><stop offset="1" stop-color="#5d6268"/>
+</linearGradient>
+<radialGradient id="llanta" cx=".4" cy=".35" r=".75">
+ <stop offset="0" stop-color="#f1f2f3"/><stop offset=".55" stop-color="#a7abb0"/><stop offset="1" stop-color="#55595e"/>
+</radialGradient>
+<radialGradient id="sombra" cx=".5" cy=".5" r=".5">
+ <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<ellipse cx="418.0" cy="280" rx="326.0" ry="12" fill="url(#sombra)"/>
+<path fill="url(#carro)" d="M118,226 L170.5,226 A49,49 0 0 1 265.5,226 L556.5,226 A49,49 0 0 1 651.5,226 L716,226
+ Q730,224 730,210 L730,54 Q730,36 712,36 L222,36 Q198,36 190,56 L150,138 Q116,146 106,164 L102,208 Q102,226 118,226 Z"/>
+<path fill="url(#vidrio)" d="M162,136 L198,60 Q202,50 214,50 L232,50 L226,134 Z"/>
+<rect x="250" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="342" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="434" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="526" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/><rect x="618" y="66" width="82" height="62" rx="6" fill="url(#vidrio)"/>
+<path d="M178,128 L204,64 L212,64 L188,130 Z" fill="#fff" opacity=".08"/>
+<path stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none" d="M222,42 L712,42 M240,140 L722,140"/>
+<path stroke="#3d4247" stroke-opacity=".6" stroke-width="1.6" fill="none" d="M240,52 L240,224 M244,140 L244,200 M330,140 L330,222 M108,188 L722,188"/>
+<rect x="300" y="160" width="22" height="5" rx="2.5" fill="#5b6066"/>
+<path d="M104,170 L146,162 L144,176 L106,182 Z" fill="#f4efe0"/>
+<path d="M728,60 L716,60 L716,110 L728,110 Z" fill="#7a5a3a"/>
+<circle cx="218" cy="238" r="40" fill="#0b0b0c"/>
+<circle cx="218" cy="238" r="37" fill="none" stroke="#1f2023" stroke-width="3"/>
+<circle cx="218" cy="238" r="25.6" fill="url(#llanta)"/>
+<line x1="218" y1="238" x2="241.3" y2="241.3" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="234.9" y2="254.4" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="222.1" y2="261.2" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="207.7" y2="259.2" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="197.2" y2="249.1" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="194.7" y2="234.7" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="201.1" y2="221.6" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="213.9" y2="214.8" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="228.3" y2="216.8" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="218" y1="238" x2="238.8" y2="226.9" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="218" cy="238" r="6.1" fill="#2b2d30"/>
+<circle cx="218" cy="238" r="3.1" fill="#D4A843"/>
+<circle cx="604" cy="238" r="40" fill="#0b0b0c"/>
+<circle cx="604" cy="238" r="37" fill="none" stroke="#1f2023" stroke-width="3"/>
+<circle cx="604" cy="238" r="25.6" fill="url(#llanta)"/>
+<line x1="604" y1="238" x2="627.3" y2="241.3" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="620.9" y2="254.4" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="608.1" y2="261.2" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="593.7" y2="259.2" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="583.2" y2="249.1" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="580.7" y2="234.7" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="587.1" y2="221.6" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="599.9" y2="214.8" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="614.3" y2="216.8" stroke="#3b3e42" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="604" y1="238" x2="624.8" y2="226.9" stroke="#3b3e42" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="604" cy="238" r="6.1" fill="#2b2d30"/>
+<circle cx="604" cy="238" r="3.1" fill="#D4A843"/>
+</svg>

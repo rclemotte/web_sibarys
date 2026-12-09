@@ -56,6 +56,44 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // Carrusel de la flota: pasa solo y también con flechas, puntos o pestañas
+  document.querySelectorAll("[data-carrusel]").forEach((car) => {
+    const seccion = car.closest("section");
+    const slides = car.querySelectorAll(".slide-flota");
+    const puntos = car.querySelectorAll(".punto-carrusel");
+    const tabs = seccion ? seccion.querySelectorAll(".pestanas [role='tab']") : [];
+    let actual = 0;
+    let timer = null;
+    const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const ir = (i) => {
+      actual = (i + slides.length) % slides.length;
+      slides.forEach((s, k) => {
+        s.classList.toggle("activo", k === actual);
+        s.setAttribute("aria-hidden", k === actual ? "false" : "true");
+      });
+      puntos.forEach((p, k) => (k === actual ? p.setAttribute("aria-current", "true") : p.removeAttribute("aria-current")));
+      tabs.forEach((t, k) => t.setAttribute("aria-selected", k === actual ? "true" : "false"));
+    };
+    const parar = () => { clearInterval(timer); timer = null; };
+    const arrancar = () => { if (!quieto && !timer) timer = setInterval(() => ir(actual + 1), 4500); };
+    car.querySelector(".flecha-carrusel.izq")?.addEventListener("click", () => { ir(actual - 1); parar(); arrancar(); });
+    car.querySelector(".flecha-carrusel.der")?.addEventListener("click", () => { ir(actual + 1); parar(); arrancar(); });
+    puntos.forEach((p, k) => p.addEventListener("click", () => { ir(k); parar(); arrancar(); }));
+    tabs.forEach((t, k) => t.addEventListener("click", () => { ir(k); parar(); arrancar(); }));
+    car.addEventListener("mouseenter", parar);
+    car.addEventListener("mouseleave", arrancar);
+    car.addEventListener("focusin", parar);
+    car.addEventListener("focusout", arrancar);
+    // deslizar con el dedo
+    let x0 = null;
+    car.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; parar(); }, { passive: true });
+    car.addEventListener("touchend", (e) => {
+      if (x0 !== null) { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) ir(actual + (dx < 0 ? 1 : -1)); }
+      x0 = null; arrancar();
+    });
+    arrancar();
+  });
+
   // Formulario de cotización
   const form = document.querySelector(".formulario");
   if (form) {

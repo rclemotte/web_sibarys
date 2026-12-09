@@ -272,3 +272,31 @@ p { margin: 0; }
 }
 
 main { overflow-x: hidden; }
+
+/* Carrusel de flota */
+.carrusel-flota { position: relative; border-radius: 32px; background: radial-gradient(120% 90% at 50% 35%, #2d2b28 0%, #1A1917 55%, #0E0D0C 100%); color: var(--blanco); padding: 28px 72px 22px; overflow: hidden; }
+.escena-flota { display: grid; }
+.slide-flota { grid-area: 1 / 1; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; opacity: 0; transform: translateX(40px); transition: opacity .5s ease, transform .5s ease; pointer-events: none; }
+.slide-flota.activo { opacity: 1; transform: none; pointer-events: auto; }
+.slide-flota img { width: min(100%, 760px); height: auto; }
+.slide-flota figcaption { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.slide-flota strong { font-family: var(--display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em; }
+.slide-flota span { color: var(--oro); font-weight: 600; font-size: 15px; }
+.slide-flota em { font-style: normal; color: var(--texto-suave); font-size: 15px; max-width: 520px; }
+.flecha-carrusel { position: absolute; top: 42%; width: 48px; height: 48px; border-radius: 999px; border: 1px solid var(--borde-claro); background: rgba(14,13,12,.6); color: var(--blanco); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background .2s; }
+.flecha-carrusel:hover { background: var(--oro); color: var(--negro); border-color: var(--oro); }
+.flecha-carrusel.izq { left: 16px; } .flecha-carrusel.der { right: 16px; }
+.puntos-carrusel { display: flex; justify-content: center; gap: 4px; margin-top: 14px; }
+.punto-carrusel { width: 28px; height: 28px; border: 0; background: transparent; cursor: pointer; position: relative; }
+.punto-carrusel::after { content: ""; position: absolute; inset: 11px 7px; border-radius: 999px; background: #4a4741; transition: background .2s, inset .2s; }
+.punto-carrusel[aria-current="true"]::after { background: var(--oro); inset: 11px 2px; }
+.nota-flota { margin-top: 14px; font-size: 14px; color: var(--gris-texto); }
+.nota-flota a { color: var(--oro-texto); font-weight: 600; }
+@media (max-width: 600px) {
+  .carrusel-flota { padding: 20px 14px 16px; border-radius: 24px; }
+  .flecha-carrusel { top: 30%; width: 40px; height: 40px; }
+  .flecha-carrusel.izq { left: 6px; } .flecha-carrusel.der { right: 6px; }
+  .slide-flota strong { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .slide-flota { transition: none; } }
+@media (max-width: 600px) { #flota .pestanas { display: none; } }
