@@ -294,7 +294,7 @@ MODELOS = [
     ("staria-hibrida.jpg", "Hyundai Staria híbrida", "Van", 10),
     ("h350.jpg", "Hyundai H350", "Minibús", 16),
     ("master.jpg", "Renault Master", "Minibús", 15),
-    ("sprinter.jpg", "Mercedes-Benz Sprinter 414 CDI", "Minibús", 15),
+    ("sprinter-414.jpg", "Mercedes-Benz Sprinter 414 CDI", "Minibús", 15),
     ("sprinter.jpg", "Mercedes-Benz Sprinter 514 CDI", "Minibús", 19),
     ("volare-v8l.jpg", "Agrale Volare V8L", "Bus", 23),
     ("volare-fly10.jpg", "Agrale Volare Fly10", "Bus", 30),
