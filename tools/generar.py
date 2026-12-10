@@ -11,7 +11,9 @@ PARTES = os.path.join(RAIZ, "tools", "partes")
 
 # --- Datos a completar cuando Sibarys los pase -------------------------------
 CONTACTO = {
-    "whatsapp": "[WHATSAPP INSTITUCIONAL]",
+    # (texto, número para WhatsApp sin + ni espacios)
+    "reservas": ("+595 982 896 000", "595982896000"),
+    "cotizaciones": ("+595 981 338 700", "595981338700"),
     "correo": "[CORREO DE CONTACTO]",
     "direccion": "[DIRECCIÓN] · Luque, Paraguay",
 }
@@ -116,7 +118,8 @@ def pie():
     </div>
     <div><h3>Páginas</h3><ul>{links}</ul></div>
     <div><h3>Contacto</h3><ul>
-      <li>{CONTACTO["whatsapp"]}</li>
+      <li>Reservas y agendamientos:<br><a href="https://wa.me/{CONTACTO["reservas"][1]}" target="_blank" rel="noopener">{CONTACTO["reservas"][0]}</a></li>
+      <li>Cotizaciones:<br><a href="https://wa.me/{CONTACTO["cotizaciones"][1]}" target="_blank" rel="noopener">{CONTACTO["cotizaciones"][0]}</a></li>
       <li>{CONTACTO["correo"]}</li>
       <li>{CONTACTO["direccion"]}</li>
     </ul></div>
@@ -477,7 +480,8 @@ def pagina_clientes():
 
 def pagina_contacto():
     datos = [
-        (WA.replace('width="18" height="18"', 'width="24" height="24"'), "WhatsApp", CONTACTO["whatsapp"]),
+        (WA.replace('width="18" height="18"', 'width="24" height="24"'), "Reservas y agendamientos", f'<a href="https://wa.me/{CONTACTO["reservas"][1]}" target="_blank" rel="noopener">{CONTACTO["reservas"][0]}</a>'),
+        (WA.replace('width="18" height="18"', 'width="24" height="24"'), "Cotizaciones", f'<a href="https://wa.me/{CONTACTO["cotizaciones"][1]}" target="_blank" rel="noopener">{CONTACTO["cotizaciones"][0]}</a>'),
         (icono(ICONOS["correo"]), "Correo", CONTACTO["correo"]),
         (icono(ICONOS["parada"]), "Dirección", CONTACTO["direccion"]),
         (icono(ICONOS["reloj"]), "Horario", "Las 24 horas, los 7 días"),

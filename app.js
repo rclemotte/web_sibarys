@@ -1,6 +1,6 @@
 // Configuración: número de WhatsApp institucional en formato internacional, sin + ni espacios.
 // Ejemplo: "595981123456". Mientras esté vacío, los botones de WhatsApp llevan al formulario.
-const WHATSAPP = "";
+const WHATSAPP = "595981338700"; // cotizaciones
 
 // Año en que empezó Sibarys: los "años de trayectoria" se calculan solos cada año.
 const ANIO_INICIO = 2008;

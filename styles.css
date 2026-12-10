@@ -390,3 +390,4 @@ main { overflow-x: hidden; }
 .slide-flota span { text-transform: uppercase; letter-spacing: .12em; font-size: 13px; font-weight: 700; }
 .contador-carrusel { text-align: center; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--gris-texto); font-variant-numeric: tabular-nums; }
 @media (max-width: 600px) { #flota .pestanas { display: flex; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; } #flota .pestana { flex: none; } .slide-flota strong { font-size: 21px; } }
+.datos-contacto a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
