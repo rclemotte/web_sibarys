@@ -291,7 +291,7 @@ MODELOS = [
     ("creta.jpg", "Hyundai Creta", "SUV", 4),
     ("kicks.jpg", "Nissan Kicks", "SUV", 4),
     ("staria.jpg", "Hyundai Staria", "Van", 10),
-    ("staria.jpg", "Hyundai Staria híbrida", "Van", 10),
+    ("staria-hibrida.jpg", "Hyundai Staria híbrida", "Van", 10),
     ("h350.jpg", "Hyundai H350", "Minibús", 16),
     ("master.jpg", "Renault Master", "Minibús", 15),
     ("sprinter.jpg", "Mercedes-Benz Sprinter 414 CDI", "Minibús", 15),
