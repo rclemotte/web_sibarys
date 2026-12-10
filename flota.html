@@ -43,42 +43,74 @@
   <section class="contenedor seccion" id="flota">
     <div class="cabecera">
       <h2 class="titulo-seccion">Recorré la flota</h2>
-      <div class="pestanas" role="tablist" aria-label="Tipos de vehículo"><button class="pestana" type="button" role="tab" aria-selected="true" aria-controls="flota-escena">Hatchback</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Sedán</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">SUV</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Van</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Minibús</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Bus</button><button class="pestana" type="button" role="tab" aria-selected="false" aria-controls="flota-escena">Camión cisterna</button></div>
+      <div class="pestanas" role="tablist" aria-label="Categorías de vehículos"><button class="pestana" type="button" role="tab" data-ir="0" data-cat="Hatchback" aria-selected="true" aria-controls="flota-escena">Hatchback</button><button class="pestana" type="button" role="tab" data-ir="2" data-cat="Sedán" aria-selected="false" aria-controls="flota-escena">Sedán</button><button class="pestana" type="button" role="tab" data-ir="5" data-cat="SUV" aria-selected="false" aria-controls="flota-escena">SUV</button><button class="pestana" type="button" role="tab" data-ir="7" data-cat="Van" aria-selected="false" aria-controls="flota-escena">Van</button><button class="pestana" type="button" role="tab" data-ir="9" data-cat="Minibús" aria-selected="false" aria-controls="flota-escena">Minibús</button><button class="pestana" type="button" role="tab" data-ir="11" data-cat="Bus" aria-selected="false" aria-controls="flota-escena">Bus</button><button class="pestana" type="button" role="tab" data-ir="14" data-cat="Camión cisterna" aria-selected="false" aria-controls="flota-escena">Camión cisterna</button></div>
     </div>
-    <div class="carrusel-flota" data-carrusel aria-roledescription="carrusel" aria-label="Tipos de vehículo">
+    <div class="carrusel-flota" data-carrusel aria-roledescription="carrusel" aria-label="Vehículos de la flota">
       <div class="escena-flota" id="flota-escena" aria-live="polite">
-        <figure class="slide-flota activo" aria-hidden="false">
-          <img src="img/flota/fotos/hb20.jpg" alt="Hatchback" width="1200" height="675" loading="lazy">
-          <figcaption><strong>Hatchback</strong> <span>Hyundai HB20 · Chevrolet Onix</span><em>Ágiles y económicos para traslados ejecutivos en la ciudad.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>3</b> pasajeros</i></small></figcaption>
+        <figure class="slide-flota activo" data-cat="Hatchback" aria-hidden="false">
+          <img src="img/flota/fotos/hb20.jpg" alt="Hyundai HB20" width="1200" height="675" loading="eager">
+          <figcaption><strong>Hyundai HB20</strong> <span>Hatchback</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>3</b> pasajeros</i></small></figcaption>
         </figure>
-        <figure class="slide-flota" aria-hidden="true">
-          <img src="img/flota/fotos/hb20s.jpg" alt="Sedán" width="1200" height="675" loading="lazy">
-          <figcaption><strong>Sedán</strong> <span>Hyundai HB20S · Chevrolet Onix Plus · Kia Soluto · Kia K3</span><em>Traslados ejecutivos para directivos, embajadas y huéspedes de hotel.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
+        <figure class="slide-flota" data-cat="Hatchback" aria-hidden="true">
+          <img src="img/flota/fotos/chevrolet-onix.jpg" alt="Chevrolet Onix" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Chevrolet Onix</strong> <span>Hatchback</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>3</b> pasajeros</i></small></figcaption>
         </figure>
-        <figure class="slide-flota" aria-hidden="true">
-          <img src="img/flota/fotos/creta.jpg" alt="Suv" width="1200" height="675" loading="lazy">
-          <figcaption><strong>SUV</strong> <span>Hyundai Creta · Nissan Kicks</span><em>Más espacio y comodidad para ejecutivos y trayectos largos.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
+        <figure class="slide-flota" data-cat="Sedán" aria-hidden="true">
+          <img src="img/flota/fotos/hb20s.jpg" alt="Hyundai HB20S" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Hyundai HB20S</strong> <span>Sedán</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
         </figure>
-        <figure class="slide-flota" aria-hidden="true">
-          <img src="img/flota/fotos/staria.jpg" alt="Van" width="1200" height="675" loading="lazy">
-          <figcaption><strong>Van</strong> <span>Hyundai Staria · Hyundai Staria híbrida</span><em>Para grupos chicos, tripulaciones y comitivas.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>10</b> pasajeros</i></small></figcaption>
+        <figure class="slide-flota" data-cat="Sedán" aria-hidden="true">
+          <img src="img/flota/fotos/chevrolet-onix-plus.jpg" alt="Chevrolet Onix Plus" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Chevrolet Onix Plus</strong> <span>Sedán</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
         </figure>
-        <figure class="slide-flota" aria-hidden="true">
-          <img src="img/flota/fotos/h350.jpg" alt="Minibús" width="1200" height="675" loading="lazy">
-          <figcaption><strong>Minibús</strong> <span>Hyundai H350 · Renault Master · Mercedes-Benz Sprinter 414 y 514</span><em>Transporte de personal por turnos, grupos y eventos. Unidades de 15 a 19 asientos.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>19</b> pasajeros</i></small></figcaption>
+        <figure class="slide-flota" data-cat="Sedán" aria-hidden="true">
+          <img src="img/flota/fotos/kia-soluto.jpg" alt="Kia Soluto" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Kia Soluto</strong> <span>Sedán</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
         </figure>
-        <figure class="slide-flota" aria-hidden="true">
-          <img src="img/flota/fotos/volare.jpg" alt="Bus" width="1200" height="675" loading="lazy">
-          <figcaption><strong>Bus</strong> <span>Agrale Volare V8L y Fly10 · Marcopolo G6, G7 o similar</span><em>Para grupos grandes, traslados de personal y eventos. Unidades de 23 a 44 asientos.</em><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>44</b> pasajeros</i></small></figcaption>
+        <figure class="slide-flota" data-cat="SUV" aria-hidden="true">
+          <img src="img/flota/fotos/creta.jpg" alt="Hyundai Creta" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Hyundai Creta</strong> <span>SUV</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
         </figure>
-        <figure class="slide-flota" aria-hidden="true">
-          <img src="img/flota/fotos/scania.jpg" alt="Camión cisterna" width="1200" height="675" loading="lazy">
-          <figcaption><strong>Camión cisterna</strong> <span>Scania</span><em>Flete de combustible y alcohol en cisternas propias.</em></figcaption>
+        <figure class="slide-flota" data-cat="SUV" aria-hidden="true">
+          <img src="img/flota/fotos/kicks.jpg" alt="Nissan Kicks" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Nissan Kicks</strong> <span>SUV</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>4</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Van" aria-hidden="true">
+          <img src="img/flota/fotos/staria.jpg" alt="Hyundai Staria" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Hyundai Staria</strong> <span>Van</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>10</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Van" aria-hidden="true">
+          <img src="img/flota/fotos/staria.jpg" alt="Hyundai Staria híbrida" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Hyundai Staria híbrida</strong> <span>Van</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>10</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Minibús" aria-hidden="true">
+          <img src="img/flota/fotos/h350.jpg" alt="Hyundai H350" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Hyundai H350</strong> <span>Minibús</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>16</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Minibús" aria-hidden="true">
+          <img src="img/flota/fotos/master.jpg" alt="Renault Master" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Renault Master</strong> <span>Minibús</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>15</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Bus" aria-hidden="true">
+          <img src="img/flota/fotos/volare-v8l.jpg" alt="Agrale Volare V8L" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Agrale Volare V8L</strong> <span>Bus</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>23</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Bus" aria-hidden="true">
+          <img src="img/flota/fotos/volare-fly10.jpg" alt="Agrale Volare Fly10" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Agrale Volare Fly10</strong> <span>Bus</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>30</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Bus" aria-hidden="true">
+          <img src="img/flota/fotos/marcopolo-g6.jpg" alt="Marcopolo G6, G7 o similar" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Marcopolo G6, G7 o similar</strong> <span>Bus</span><small class="capacidad"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg><i>Hasta <b>44</b> pasajeros</i></small></figcaption>
+        </figure>
+        <figure class="slide-flota" data-cat="Camión cisterna" aria-hidden="true">
+          <img src="img/flota/fotos/scania.jpg" alt="Scania" width="1200" height="675" loading="lazy">
+          <figcaption><strong>Scania</strong> <span>Camión cisterna</span><small class="capacidad"><i>Flete de combustible y alcohol</i></small></figcaption>
         </figure>
       </div>
       <button class="flecha-carrusel izq" type="button" aria-label="Vehículo anterior"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
       <button class="flecha-carrusel der" type="button" aria-label="Vehículo siguiente"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-      <div class="puntos-carrusel"><button class="punto-carrusel" type="button" aria-label="Ver Hatchback" aria-current="true"></button><button class="punto-carrusel" type="button" aria-label="Ver Sedán"></button><button class="punto-carrusel" type="button" aria-label="Ver SUV"></button><button class="punto-carrusel" type="button" aria-label="Ver Van"></button><button class="punto-carrusel" type="button" aria-label="Ver Minibús"></button><button class="punto-carrusel" type="button" aria-label="Ver Bus"></button><button class="punto-carrusel" type="button" aria-label="Ver Camión cisterna"></button></div>
+      <p class="contador-carrusel"><span data-actual>1</span> / 15</p>
     </div>
     <p class="nota-flota">Imágenes de referencia. Capacidad máxima de pasajeros por vehículo. <a href="contacto.html">Cotizar un traslado</a></p>
   </section>

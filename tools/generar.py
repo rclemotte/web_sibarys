@@ -218,7 +218,7 @@ def pagina_inicio():
 </section>
 
 <div class="zona-clara">
-{a_contacto(parte("flota")).replace('<a href="contacto.html">Cotizar un traslado</a>', '<a href="flota.html">Ver toda la flota</a>')}
+{carrusel_flota('Nuestra flota<span style="color:#B08A35">.</span>', '<a href="flota.html">Ver toda la flota</a>')}
 
 {parte("coordinacion")}
 
@@ -276,6 +276,63 @@ CAPACIDADES = [
     ("fotos/scania.jpg", "Camión cisterna", "Scania", None),
 ]
 
+# Carrusel de la flota: un vehículo por diapositiva (modelo como título, categoría abajo)
+MODELOS = [
+    ("hb20.jpg", "Hyundai HB20", "Hatchback", 3),
+    ("chevrolet-onix.jpg", "Chevrolet Onix", "Hatchback", 3),
+    ("hb20s.jpg", "Hyundai HB20S", "Sedán", 4),
+    ("chevrolet-onix-plus.jpg", "Chevrolet Onix Plus", "Sedán", 4),
+    ("kia-soluto.jpg", "Kia Soluto", "Sedán", 4),
+    ("creta.jpg", "Hyundai Creta", "SUV", 4),
+    ("kicks.jpg", "Nissan Kicks", "SUV", 4),
+    ("staria.jpg", "Hyundai Staria", "Van", 10),
+    ("staria.jpg", "Hyundai Staria híbrida", "Van", 10),
+    ("h350.jpg", "Hyundai H350", "Minibús", 16),
+    ("master.jpg", "Renault Master", "Minibús", 15),
+    ("volare-v8l.jpg", "Agrale Volare V8L", "Bus", 23),
+    ("volare-fly10.jpg", "Agrale Volare Fly10", "Bus", 30),
+    ("marcopolo-g6.jpg", "Marcopolo G6, G7 o similar", "Bus", 44),
+    ("scania.jpg", "Scania", "Camión cisterna", None),
+]
+
+ICONO_PASAJEROS = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg>'
+
+
+def carrusel_flota(titulo, enlace):
+    categorias = []
+    for _, _, c, _ in MODELOS:
+        if c not in categorias:
+            categorias.append(c)
+    primera = {c: next(i for i, m in enumerate(MODELOS) if m[2] == c) for c in categorias}
+    tabs = "".join(
+        f'<button class="pestana" type="button" role="tab" data-ir="{primera[c]}" data-cat="{c}" aria-selected="{"true" if k == 0 else "false"}" aria-controls="flota-escena">{c}</button>'
+        for k, c in enumerate(categorias)
+    )
+    slides = "".join(
+        f'''
+        <figure class="slide-flota{" activo" if i == 0 else ""}" data-cat="{c}" aria-hidden="{"false" if i == 0 else "true"}">
+          <img src="img/flota/fotos/{f}" alt="{m}" width="1200" height="675" loading="{"eager" if i == 0 else "lazy"}">
+          <figcaption><strong>{m}</strong> <span>{c}</span>{f'<small class="capacidad">{ICONO_PASAJEROS}<i>Hasta <b>{cap}</b> pasajeros</i></small>' if cap else '<small class="capacidad"><i>Flete de combustible y alcohol</i></small>'}</figcaption>
+        </figure>'''
+        for i, (f, m, c, cap) in enumerate(MODELOS)
+    )
+    flecha = lambda d, p: f'<button class="flecha-carrusel {d}" type="button" aria-label="Vehículo {p}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="{"M15 6l-6 6 6 6" if d == "izq" else "M9 6l6 6-6 6"}"/></svg></button>'
+    return f'''  <section class="contenedor seccion" id="flota">
+    <div class="cabecera">
+      <h2 class="titulo-seccion">{titulo}</h2>
+      <div class="pestanas" role="tablist" aria-label="Categorías de vehículos">{tabs}</div>
+    </div>
+    <div class="carrusel-flota" data-carrusel aria-roledescription="carrusel" aria-label="Vehículos de la flota">
+      <div class="escena-flota" id="flota-escena" aria-live="polite">{slides}
+      </div>
+      {flecha("izq", "anterior")}
+      {flecha("der", "siguiente")}
+      <p class="contador-carrusel"><span data-actual>1</span> / {len(MODELOS)}</p>
+    </div>
+    <p class="nota-flota">Imágenes de referencia. Capacidad máxima de pasajeros por vehículo. {enlace}</p>
+  </section>'''
+
+
 GALERIA = [
     ("linea-ejecutiva.jpg", "Línea ejecutiva: sedán, SUV y van", ""),
     ("minibuses.jpg", "Minibuses en nuestro tinglado", "object-position:center 65%"),
@@ -300,7 +357,7 @@ def pagina_flota():
         f'<figure class="foto-galeria"><img src="img/{f}" alt="{t}" loading="lazy" style="{e}"><figcaption>{t}</figcaption></figure>'
         for f, t, e in GALERIA
     )
-    flota = a_contacto(parte("flota")).replace('<h2 class="titulo-seccion">Nuestra flota<span style="color:#B08A35">.</span></h2>', '<h2 class="titulo-seccion">Recorré la flota</h2>')
+    flota = carrusel_flota("Recorré la flota", '<a href="contacto.html">Cotizar un traslado</a>')
     return (
         head(
             "Flota · Sibarys Transporte Corporativo",

@@ -385,3 +385,8 @@ main { overflow-x: hidden; }
 
 .hero-foto video { width: 100%; height: clamp(320px, 46vw, 620px); object-fit: cover; display: block; background: #1A1917; }
 .slide-flota img { border-radius: 18px; }
+
+.slide-flota strong { font-size: 26px; }
+.slide-flota span { text-transform: uppercase; letter-spacing: .12em; font-size: 13px; font-weight: 700; }
+.contador-carrusel { text-align: center; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--gris-texto); font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) { #flota .pestanas { display: flex; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; } #flota .pestana { flex: none; } .slide-flota strong { font-size: 21px; } }
