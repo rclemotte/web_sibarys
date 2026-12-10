@@ -267,12 +267,12 @@ def pagina_servicios():
 
 
 CAPACIDADES = [
-    ("fotos/hb20.jpg", "Hatchback", "Hyundai HB20", 4),
-    ("fotos/hb20s.jpg", "Sedán", "Hyundai HB20S", 4),
+    ("fotos/hb20.jpg", "Hatchback", "Hyundai HB20 · Chevrolet Onix", 3),
+    ("fotos/hb20s.jpg", "Sedán", "Hyundai HB20S · Chevrolet Onix Plus · Kia Soluto · Kia K3", 4),
     ("fotos/creta.jpg", "SUV", "Hyundai Creta · Nissan Kicks", 4),
-    ("fotos/staria.jpg", "Van", "Hyundai Staria · Staria híbrida · Hyundai H1", 10),
-    ("fotos/h350.jpg", "Minibús", "Sprinter · Master · H350 (15 y 19 asientos)", 19),
-    ("fotos/volare.jpg", "Bus", "Volare · buses de 44 asientos", 44),
+    ("fotos/staria.jpg", "Van", "Hyundai Staria · Staria híbrida", 10),
+    ("fotos/h350.jpg", "Minibús", "H350 (16) · Master (15) · Sprinter 414 (15) · Sprinter 514 (19)", 19),
+    ("fotos/volare.jpg", "Bus", "Volare V8L (23) · Volare Fly10 (30) · Marcopolo G6/G7 o similar (44)", 44),
     ("fotos/scania.jpg", "Camión cisterna", "Scania", None),
 ]
 
