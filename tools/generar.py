@@ -14,8 +14,9 @@ CONTACTO = {
     # (texto, número para WhatsApp sin + ni espacios)
     "reservas": ("+595 982 896 000", "595982896000"),
     "cotizaciones": ("+595 981 338 700", "595981338700"),
-    "correo": "[CORREO DE CONTACTO]",
-    "direccion": "[DIRECCIÓN] · Luque, Paraguay",
+    "correo": "comercial@sibarys.com.py",
+    "mapa": "https://maps.app.goo.gl/ubNfsNxnJojWJMJY8",
+    "direccion": "Av. Itá Yvaté 9699 entre Manuel R. Zavala y San Blas · Luque, Paraguay",
 }
 # (nombre, url) — los que estén vacíos no se muestran
 REDES = [("Instagram", ""), ("Facebook", ""), ("LinkedIn", "")]
@@ -120,8 +121,8 @@ def pie():
     <div><h3>Contacto</h3><ul>
       <li>Reservas y agendamientos:<br><a href="https://wa.me/{CONTACTO["reservas"][1]}" target="_blank" rel="noopener">{CONTACTO["reservas"][0]}</a></li>
       <li>Cotizaciones:<br><a href="https://wa.me/{CONTACTO["cotizaciones"][1]}" target="_blank" rel="noopener">{CONTACTO["cotizaciones"][0]}</a></li>
-      <li>{CONTACTO["correo"]}</li>
-      <li>{CONTACTO["direccion"]}</li>
+      <li><a href="mailto:{CONTACTO["correo"]}">{CONTACTO["correo"]}</a></li>
+      <li><a href="{CONTACTO["mapa"]}" target="_blank" rel="noopener">{CONTACTO["direccion"]}</a></li>
     </ul></div>
     {col_redes}
   </div>
@@ -418,7 +419,8 @@ def pagina_nosotros():
   <div class="historia">
     <h2 class="titulo-seccion">Seguridad, comodidad y lujo.</h2>
     <div>
-      <p>Se llama sibarita a una persona de gustos refinados. La palabra viene de Síbari, en Calabria, antigua colonia griega de Sýbaris, famosa por la exquisitez de sus servicios.</p>
+      <p>Se denomina sibarita a una persona de gustos refinados, que aprecia la calidad, el confort y la excelencia. El término proviene de Síbaris (Sýbaris), antigua colonia griega situada en Calabria, al sur de Italia, reconocida por la prosperidad, la sofisticación y el refinado estilo de vida de sus habitantes.</p>
+      <p>De esta manera, el origen del nombre se vincula naturalmente con los valores que busca transmitir SÍBARYS: calidad, confort, distinción y excelencia en el servicio.</p>
       <p>Desde 2012 la marca Sibarys dejó atrás la imagen de remís para presentarse como transporte ejecutivo y corporativo. Hoy trabajamos con flota renovada, base operativa las 24 horas, tinglado propio, taller de mantenimiento y lavadero exclusivo para nuestros móviles.</p>
     </div>
   </div>
@@ -482,8 +484,8 @@ def pagina_contacto():
     datos = [
         (WA.replace('width="18" height="18"', 'width="24" height="24"'), "Reservas y agendamientos", f'<a href="https://wa.me/{CONTACTO["reservas"][1]}" target="_blank" rel="noopener">{CONTACTO["reservas"][0]}</a>'),
         (WA.replace('width="18" height="18"', 'width="24" height="24"'), "Cotizaciones", f'<a href="https://wa.me/{CONTACTO["cotizaciones"][1]}" target="_blank" rel="noopener">{CONTACTO["cotizaciones"][0]}</a>'),
-        (icono(ICONOS["correo"]), "Correo", CONTACTO["correo"]),
-        (icono(ICONOS["parada"]), "Dirección", CONTACTO["direccion"]),
+        (icono(ICONOS["correo"]), "Correo", f'<a href="mailto:{CONTACTO["correo"]}">{CONTACTO["correo"]}</a>'),
+        (icono(ICONOS["parada"]), "Dirección", f'<a href="{CONTACTO["mapa"]}" target="_blank" rel="noopener">{CONTACTO["direccion"]}</a>'),
         (icono(ICONOS["reloj"]), "Horario", "Las 24 horas, los 7 días"),
     ]
     tarjetas = "".join(f'<li><span class="rubro-icono">{i}</span><div><h3>{t}</h3><p>{v}</p></div></li>' for i, t, v in datos)
