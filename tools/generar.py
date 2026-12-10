@@ -123,7 +123,7 @@ def pie():
     {col_redes}
   </div>
   <div class="contenedor pie-base">
-    <span>© 2026 Sibarys S.A.</span>
+    <span>© <span data-anio>2026</span> Sibarys S.A.</span>
     <span>Powered by Riccardo Clemotte</span>
   </div>
 </footer>
@@ -405,11 +405,11 @@ def pagina_nosotros():
     return (
         head(
             "Nosotros · Sibarys Transporte Corporativo",
-            "18 años de trayectoria en transporte corporativo. Equipo de coordinación y logística, base operativa 24/7, tinglado y taller propios en Luque.",
+            "En transporte corporativo desde 2008. Equipo de coordinación y logística, base operativa 24/7, tinglado y taller propios en Luque.",
         )
         + nav("nosotros.html")
         + "\n<main>\n"
-        + titulo_pagina("Noso", "tros", "18 años moviendo a las empresas de Paraguay, desde nuestra base en Luque.")
+        + titulo_pagina("Noso", "tros", "<span data-anios>18</span> años moviendo a las empresas de Paraguay, desde nuestra base en Luque.")
         + f'''
 <section class="contenedor seccion" style="padding-top:0">
   <div class="historia">

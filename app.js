@@ -2,7 +2,15 @@
 // Ejemplo: "595981123456". Mientras esté vacío, los botones de WhatsApp llevan al formulario.
 const WHATSAPP = "";
 
+// Año en que empezó Sibarys: los "años de trayectoria" se calculan solos cada año.
+const ANIO_INICIO = 2008;
+
 document.addEventListener("DOMContentLoaded", () => {
+  // Años de trayectoria y año del pie, siempre al día
+  const hoy = new Date().getFullYear();
+  document.querySelectorAll("[data-anios]").forEach((el) => (el.textContent = String(hoy - ANIO_INICIO)));
+  document.querySelectorAll("[data-anio]").forEach((el) => (el.textContent = String(hoy)));
+
   // Menú en celular
   const nav = document.querySelector(".nav");
   const btnMenu = document.querySelector(".btn-menu");
