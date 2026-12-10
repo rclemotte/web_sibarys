@@ -94,6 +94,10 @@ document.addEventListener("DOMContentLoaded", () => {
     arrancar();
   });
 
+  // Video de portada: quieto si la persona pidió menos movimiento
+  const video = document.querySelector(".video-portada");
+  if (video && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { video.removeAttribute("autoplay"); video.pause(); }
+
   // Formulario de cotización
   const form = document.querySelector(".formulario");
   if (form) {

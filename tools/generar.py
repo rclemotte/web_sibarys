@@ -273,7 +273,7 @@ CAPACIDADES = [
     ("fotos/staria.jpg", "Van", "Hyundai Staria · Staria híbrida · Hyundai H1", 10),
     ("fotos/h350.jpg", "Minibús", "Sprinter · Master · H350 (15 y 19 asientos)", 19),
     ("fotos/volare.jpg", "Bus", "Volare · buses de 44 asientos", 44),
-    ("cisterna.svg", "Camión cisterna", "Scania", None),
+    ("fotos/scania.jpg", "Camión cisterna", "Scania", None),
 ]
 
 GALERIA = [

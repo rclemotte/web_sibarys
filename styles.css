@@ -382,3 +382,6 @@ main { overflow-x: hidden; }
 .flecha-carrusel { background: #ffffff; color: var(--negro); border-color: #DEDAD2; box-shadow: 0 4px 14px -6px rgba(0,0,0,.25); }
 .punto-carrusel::after { background: #D6D2C9; }
 .tarjeta-capacidad img { background: #ffffff; border-radius: 16px; aspect-ratio: 16 / 9; object-fit: contain; }
+
+.hero-foto video { width: 100%; height: clamp(320px, 46vw, 620px); object-fit: cover; display: block; background: #1A1917; }
+.slide-flota img { border-radius: 18px; }
