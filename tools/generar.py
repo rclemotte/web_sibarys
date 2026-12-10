@@ -421,7 +421,7 @@ def pagina_nosotros():
     <div>
       <p>Se denomina sibarita a una persona de gustos refinados, que aprecia la calidad, el confort y la excelencia. El término proviene de Síbaris (Sýbaris), antigua colonia griega situada en Calabria, al sur de Italia, reconocida por la prosperidad, la sofisticación y el refinado estilo de vida de sus habitantes.</p>
       <p>De esta manera, el origen del nombre se vincula naturalmente con los valores que busca transmitir SÍBARYS: calidad, confort, distinción y excelencia en el servicio.</p>
-      <p>Desde 2012 la marca Sibarys dejó atrás la imagen de remís para presentarse como transporte ejecutivo y corporativo. Hoy trabajamos con flota renovada, base operativa las 24 horas, tinglado propio, taller de mantenimiento y lavadero exclusivo para nuestros móviles.</p>
+      <p>Sibarys nació en 2008 y es pionera en el rubro. En 2012 la marca dejó atrás la imagen de remís para presentarse como transporte ejecutivo y corporativo. Hoy trabajamos con flota renovada, base operativa las 24 horas, tinglado propio, taller de mantenimiento y lavadero exclusivo para nuestros móviles.</p>
     </div>
   </div>
 {bento}
