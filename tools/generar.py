@@ -267,13 +267,13 @@ def pagina_servicios():
 
 
 CAPACIDADES = [
-    ("hatch", "Hatchback", "Hyundai HB20", 4),
-    ("sedan", "Sedán", "Hyundai HB20S", 4),
-    ("suv", "SUV", "Hyundai Creta · Nissan Kicks", 4),
-    ("van", "Van", "Hyundai Staria · Staria híbrida · Hyundai H1", 10),
-    ("minibus-19", "Minibús", "Sprinter · Master · H350 (15 y 19 asientos)", 19),
-    ("microbus", "Bus", "Volare · buses de 44 asientos", 44),
-    ("cisterna", "Camión cisterna", "Scania", None),
+    ("fotos/hb20.jpg", "Hatchback", "Hyundai HB20", 4),
+    ("fotos/hb20s.jpg", "Sedán", "Hyundai HB20S", 4),
+    ("fotos/creta.jpg", "SUV", "Hyundai Creta · Nissan Kicks", 4),
+    ("fotos/staria.jpg", "Van", "Hyundai Staria · Staria híbrida · Hyundai H1", 10),
+    ("fotos/h350.jpg", "Minibús", "Sprinter · Master · H350 (15 y 19 asientos)", 19),
+    ("fotos/volare.jpg", "Bus", "Volare · buses de 44 asientos", 44),
+    ("cisterna.svg", "Camión cisterna", "Scania", None),
 ]
 
 GALERIA = [
@@ -289,7 +289,7 @@ def pagina_flota():
     tarjetas = "".join(
         f'''
       <li class="tarjeta-capacidad">
-        <img src="img/flota/{f}.svg" alt="" width="800" height="300" loading="lazy">
+        <img src="img/flota/{f}" alt="" loading="lazy">
         <h3>{n}</h3>
         <p>{m}</p>
         {f'<span class="cupo">Hasta <b>{c}</b> pasajeros</span>' if c else '<span class="cupo">Flete en cisterna</span>'}

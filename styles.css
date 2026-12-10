@@ -371,3 +371,14 @@ main { overflow-x: hidden; }
   .tarjeta-capacidad p { font-size: 12px; }
   .cupo { font-size: 12px; padding: 5px 10px; }
 }
+
+/* Carrusel y tarjetas con fotos de referencia (fondo blanco) */
+.carrusel-flota { background: #ffffff; color: var(--negro); border: 1px solid #E6E3DC; }
+.slide-flota img { width: min(100%, 720px); aspect-ratio: 16 / 9; object-fit: contain; }
+.slide-flota em { color: var(--gris-texto); }
+.slide-flota span { color: var(--oro-texto); }
+.capacidad { color: var(--negro); background: #FBF5E6; border-color: #E9D6A6; }
+.capacidad svg, .capacidad b { color: var(--oro-texto); }
+.flecha-carrusel { background: #ffffff; color: var(--negro); border-color: #DEDAD2; box-shadow: 0 4px 14px -6px rgba(0,0,0,.25); }
+.punto-carrusel::after { background: #D6D2C9; }
+.tarjeta-capacidad img { background: #ffffff; border-radius: 16px; aspect-ratio: 16 / 9; object-fit: contain; }
