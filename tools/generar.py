@@ -533,8 +533,27 @@ PAGINAS = {
     "contacto.html": pagina_contacto,
 }
 
+SITIO = "https://www.sibarys.com.py"
+
+
+def con_dominio(html, nombre):
+    """Direcciones completas para buscadores y vistas previas de WhatsApp."""
+    url = SITIO + "/" + ("" if nombre == "index.html" else nombre)
+    return html.replace(
+        '<meta property="og:image" content="img/og.jpg">',
+        f'<meta property="og:image" content="{SITIO}/img/og.jpg">\n<meta property="og:url" content="{url}">\n<link rel="canonical" href="{url}">',
+    )
+
+
 if __name__ == "__main__":
     for nombre, fn in PAGINAS.items():
         with open(os.path.join(RAIZ, nombre), "w", encoding="utf-8") as f:
-            f.write(fn())
+            f.write(con_dominio(fn(), nombre))
         print("generada", nombre)
+    with open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+        for nombre in PAGINAS:
+            f.write(f"  <url><loc>{SITIO}/{'' if nombre == 'index.html' else nombre}</loc></url>\n")
+        f.write("</urlset>\n")
+    with open(os.path.join(RAIZ, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(f"User-agent: *\nAllow: /\nSitemap: {SITIO}/sitemap.xml\n")
