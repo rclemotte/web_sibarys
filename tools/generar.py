@@ -273,11 +273,12 @@ def pagina_servicios():
 CAPACIDADES = [
     ("fotos/hb20.jpg", "Hatchback", "Hyundai HB20 · Chevrolet Onix", 3),
     ("fotos/hb20s.jpg", "Sedán", "Hyundai HB20S · Chevrolet Onix Plus · Kia Soluto · Kia K3", 4),
-    ("fotos/creta.jpg", "SUV", "Hyundai Creta · Nissan Kicks", 4),
+    ("fotos/creta.jpg", "SUV", "Hyundai Creta · Nissan Kicks · Chevrolet Tracker · Toyota Corolla Cross", 4),
+    ("fotos/toyota-hilux.jpg", "4x4", "Toyota Hilux · Toyota Fortuner · Chevrolet S10 · Chevrolet Trailblazer · Maxus T60", None),
     ("fotos/staria.jpg", "Van", "Hyundai Staria · Staria híbrida", 10),
     ("fotos/h350.jpg", "Minibús", "H350 (16) · Master (15) · Sprinter 414 (15) · Sprinter 514 (19)", 19),
     ("fotos/volare.jpg", "Bus", "Volare V8L (23) · Volare Fly10 (30) · Marcopolo G6/G7 o similar (44)", 44),
-    ("fotos/scania.jpg", "Camión cisterna", "Scania", None),
+    ("fotos/scania-g420.jpg", "Camión cisterna", "Scania G420 · Scania R410 · Iveco Hi-Way 440", None),
 ]
 
 # Carrusel de la flota: un vehículo por diapositiva (modelo como título, categoría abajo)
@@ -290,6 +291,13 @@ MODELOS = [
     ("kia-k3.jpg", "Kia K3", "Sedán", 4),
     ("creta.jpg", "Hyundai Creta", "SUV", 4),
     ("kicks.jpg", "Nissan Kicks", "SUV", 4),
+    ("chevrolet-tracker.jpg", "Chevrolet Tracker", "SUV", 4),
+    ("toyota-corolla-cross.jpg", "Toyota Corolla Cross", "SUV", 4),
+    ("toyota-hilux.jpg", "Toyota Hilux", "4x4", None),
+    ("toyota-fortuner.jpg", "Toyota Fortuner", "4x4", None),
+    ("chevrolet-s10.jpg", "Chevrolet S10", "4x4", None),
+    ("chevrolet-trailblazer.jpg", "Chevrolet Trailblazer", "4x4", None),
+    ("maxus-t60.jpg", "Maxus T60", "4x4", None),
     ("staria.jpg", "Hyundai Staria", "Van", 10),
     ("staria-hibrida.jpg", "Hyundai Staria híbrida", "Van", 10),
     ("h350.jpg", "Hyundai H350", "Minibús", 16),
@@ -299,7 +307,9 @@ MODELOS = [
     ("volare-v8l.jpg", "Agrale Volare V8L", "Bus", 23),
     ("volare-fly10.jpg", "Agrale Volare Fly10", "Bus", 30),
     ("marcopolo-g6.jpg", "Marcopolo G6, G7 o similar", "Bus", 44),
-    ("scania.jpg", "Scania", "Camión cisterna", None),
+    ("scania-g420.jpg", "Scania G420", "Camión cisterna", None),
+    ("scania-r410.jpg", "Scania R410", "Camión cisterna", None),
+    ("iveco-hiway-440.jpg", "Iveco Hi-Way 440", "Camión cisterna", None),
 ]
 
 ICONO_PASAJEROS = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.3.1 4.2 1.7 5 4.8"/></svg>'
@@ -319,7 +329,7 @@ def carrusel_flota(titulo, enlace):
         f'''
         <figure class="slide-flota{" activo" if i == 0 else ""}" data-cat="{c}" aria-hidden="{"false" if i == 0 else "true"}">
           <img src="img/flota/fotos/{f}" alt="{m}" width="1200" height="675" loading="{"eager" if i == 0 else "lazy"}">
-          <figcaption><strong>{m}</strong> <span>{c}</span>{f'<small class="capacidad">{ICONO_PASAJEROS}<i>Hasta <b>{cap}</b> pasajeros</i></small>' if cap else '<small class="capacidad"><i>Flete de combustible y alcohol</i></small>'}</figcaption>
+          <figcaption><strong>{m}</strong> <span>{c}</span>{f'<small class="capacidad">{ICONO_PASAJEROS}<i>Hasta <b>{cap}</b> pasajeros</i></small>' if cap else ('<small class="capacidad"><i>De 25.000, 35.000, 37.000 y 40.000 litros</i></small>' if c == "Camión cisterna" else '')}</figcaption>
         </figure>'''
         for i, (f, m, c, cap) in enumerate(MODELOS)
     )
@@ -356,7 +366,7 @@ def pagina_flota():
         <img src="img/flota/{f}" alt="" loading="lazy">
         <h3>{n}</h3>
         <p>{m}</p>
-        {f'<span class="cupo">Hasta <b>{c}</b> pasajeros</span>' if c else '<span class="cupo">Flete en cisterna</span>'}
+        {f'<span class="cupo">Hasta <b>{c}</b> pasajeros</span>' if c else ('<span class="cupo">25.000 a 40.000 litros</span>' if n == "Camión cisterna" else '<span class="cupo">Doble tracción</span>')}
       </li>'''
         for f, n, m, c in CAPACIDADES
     )
