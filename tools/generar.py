@@ -275,6 +275,7 @@ CAPACIDADES = [
     ("fotos/hb20s.jpg", "Sedán", "Hyundai HB20S · Chevrolet Onix Plus · Kia Soluto · Kia K3", 4),
     ("fotos/creta.jpg", "SUV", "Hyundai Creta · Nissan Kicks · Chevrolet Tracker · Toyota Corolla Cross", 4),
     ("fotos/toyota-hilux.jpg", "4x4", "Toyota Hilux · Toyota Fortuner · Chevrolet S10 · Chevrolet Trailblazer · Maxus T60", None),
+    ("fotos/bmw-x1.jpg", "Alta gama", "BMW X1 · Mercedes-Benz C250", None),
     ("fotos/staria.jpg", "Van", "Hyundai Staria · Staria híbrida", 10),
     ("fotos/h350.jpg", "Minibús", "H350 (16) · Master (15) · Sprinter 414 (15) · Sprinter 514 (19)", 19),
     ("fotos/volare.jpg", "Bus", "Volare V8L (23) · Volare Fly10 (30) · Marcopolo G6/G7 o similar (44)", 44),
@@ -298,6 +299,8 @@ MODELOS = [
     ("chevrolet-s10.jpg", "Chevrolet S10", "4x4", None),
     ("chevrolet-trailblazer.jpg", "Chevrolet Trailblazer", "4x4", None),
     ("maxus-t60.jpg", "Maxus T60", "4x4", None),
+    ("bmw-x1.jpg", "BMW X1", "Alta gama", None),
+    ("mercedes-c250.jpg", "Mercedes-Benz C250", "Alta gama", None),
     ("staria.jpg", "Hyundai Staria", "Van", 10),
     ("staria-hibrida.jpg", "Hyundai Staria híbrida", "Van", 10),
     ("h350.jpg", "Hyundai H350", "Minibús", 16),
@@ -366,7 +369,7 @@ def pagina_flota():
         <img src="img/flota/{f}" alt="" loading="lazy">
         <h3>{n}</h3>
         <p>{m}</p>
-        {f'<span class="cupo">Hasta <b>{c}</b> pasajeros</span>' if c else ('<span class="cupo">25.000 a 40.000 litros</span>' if n == "Camión cisterna" else '<span class="cupo">Doble tracción</span>')}
+        {f'<span class="cupo">Hasta <b>{c}</b> pasajeros</span>' if c else ('<span class="cupo">25.000 a 40.000 litros</span>' if n == "Camión cisterna" else ('<span class="cupo">Para ocasiones especiales</span>' if n == "Alta gama" else '<span class="cupo">Doble tracción</span>'))}
       </li>'''
         for f, n, m, c in CAPACIDADES
     )
