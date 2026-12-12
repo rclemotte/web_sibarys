@@ -103,8 +103,21 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // Video de portada: quieto si la persona pidió menos movimiento
+  // Video de portada: se carga recién cuando la página terminó de cargar,
+  // en versión chica para celulares, y no se carga si el usuario ahorra datos.
   const video = document.querySelector(".video-portada");
-  if (video && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { video.removeAttribute("autoplay"); video.pause(); }
+  if (video) {
+    const conexion = navigator.connection || {};
+    const ahorro = conexion.saveData || /(^|-)2g$/.test(conexion.effectiveType || "");
+    const sinMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const cargar = () => {
+      if (ahorro || sinMovimiento) return; // queda la foto de portada
+      video.src = window.innerWidth <= 800 ? video.dataset.videoChico : video.dataset.videoGrande;
+      video.play().catch(() => {});
+    };
+    if (document.readyState === "complete") setTimeout(cargar, 300);
+    else window.addEventListener("load", () => setTimeout(cargar, 300), { once: true });
+  }
 
   // Formulario de cotización
   const form = document.querySelector(".formulario");
