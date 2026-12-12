@@ -540,9 +540,53 @@ PAGINAS = {
 SITIO = "https://www.sibarys.com.py"
 
 
+def datos_empresa():
+    """Datos estructurados (schema.org) para que Google muestre la ficha de la empresa."""
+    import json
+    d = {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": SITIO + "/#empresa",
+        "name": "Sibarys",
+        "legalName": "Sibarys S.A.",
+        "url": SITIO + "/",
+        "logo": SITIO + "/img/logo.png",
+        "image": SITIO + "/img/og.jpg",
+        "description": "Transporte corporativo y ejecutivo para empresas, aerolíneas, embajadas y hoteles en Paraguay. Flete de combustible y alcohol en cisternas.",
+        "foundingDate": "2008",
+        "telephone": CONTACTO["reservas"][0],
+        "email": CONTACTO["correo"],
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. Itá Yvaté 9699 entre Manuel R. Zavala y San Blas",
+            "addressLocality": "Luque",
+            "addressRegion": "Central",
+            "addressCountry": "PY",
+        },
+        "hasMap": CONTACTO["mapa"],
+        "areaServed": {"@type": "Country", "name": "Paraguay"},
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "00:00",
+            "closes": "23:59",
+        },
+        "contactPoint": [
+            {"@type": "ContactPoint", "contactType": "reservations", "telephone": CONTACTO["reservas"][0], "availableLanguage": "es"},
+            {"@type": "ContactPoint", "contactType": "sales", "telephone": CONTACTO["cotizaciones"][0], "email": CONTACTO["correo"], "availableLanguage": "es"},
+        ],
+    }
+    redes = [u for u in (REDES.values() if isinstance(REDES, dict) else [r[1] for r in REDES]) if u]
+    if redes:
+        d["sameAs"] = redes
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
+
+
 def con_dominio(html, nombre):
     """Direcciones completas para buscadores y vistas previas de WhatsApp."""
     url = SITIO + "/" + ("" if nombre == "index.html" else nombre)
+    if nombre in ("index.html", "contacto.html"):
+        html = html.replace("</head>", datos_empresa() + "\n</head>", 1)
     return html.replace(
         '<meta property="og:image" content="img/og.jpg">',
         f'<meta property="og:image" content="{SITIO}/img/og.jpg">\n<meta property="og:url" content="{url}">\n<link rel="canonical" href="{url}">',
